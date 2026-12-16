@@ -39,7 +39,15 @@
         "@id": "https://movewithfacts.com/#org",
         "name": "MoveWithFacts",
         "url": "https://movewithfacts.com/",
-        "logo": "https://movewithfacts.com/assets/icon-512.png"
+        "logo": "https://movewithfacts.com/assets/icon-512.png",
+        "email": "hello@movewithfacts.com",
+        "sameAs": [
+          "https://www.instagram.com/movewithfacts/",
+          "https://www.youtube.com/@movewithfacts",
+          "https://www.facebook.com/profile.php?id=61597596993682",
+          "https://www.linkedin.com/company/movewithfacts",
+          "https://x.com/movewithfacts"
+        ]
       },
       {
         "@type": "WebSite",
@@ -109,6 +117,9 @@
     @media (max-width: 520px) { .wide { display: none; } button { flex: 1 1 100%; } }
     footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #8C97A6; border-top: 1px solid var(--line); padding-top: 18px; }
     footer a { color: #8C97A6; }
+    .social { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; padding: 0; list-style: none; }
+    .social a { text-decoration: none; }
+    .social a:hover, .social a:focus-visible { color: var(--ink); text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -138,6 +149,13 @@
 
     <footer>
       <span>&copy; <span id="year">2026</span> MoveWithFacts</span>
+      <ul class="social" aria-label="MoveWithFacts on social media">
+        <li><a href="https://www.instagram.com/movewithfacts/" target="_blank" rel="noopener me">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@movewithfacts" target="_blank" rel="noopener me">YouTube</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61597596993682" target="_blank" rel="noopener me">Facebook</a></li>
+        <li><a href="https://www.linkedin.com/company/movewithfacts" target="_blank" rel="noopener me">LinkedIn</a></li>
+        <li><a href="https://x.com/movewithfacts" target="_blank" rel="noopener me">X</a></li>
+      </ul>
       <span>Information, not legal advice.</span>
     </footer>
   </div>
